@@ -1,6 +1,6 @@
-# LifeSync (Assignment Tracker)
+# Assignment Tracker (LifeSync)
 
-LifeSync is an offline desktop application for managing study and daily life in one place. It is built with Java Swing and stores all data locally in SQLite. The application window shows the name **Assignment Tracker**.
+Assignment Tracker is an offline desktop application for managing study and daily life in one place. It is built with Java Swing and stores all data locally in SQLite. The application window shows the name **Assignment Tracker**.
 
 ## Features
 
